@@ -1,0 +1,7 @@
+2026-07-04 12:59:19.482875) BLOCKED /login.php username=' OR 1=1 -- -&password=x
+2026-07-04 13:06:20.295186) BLOCKED /login.php username=%27+OR+1%3D1+--+-&password=x
+2026-07-04 13:16:29.586481) BLOCKED /login.php username=%27+OR+1%3D1+--+-&password=x
+2026-07-04 13:18:33.163098) BLOCKED /login.php username=%27+OR+1%3D1+--+-&password=%3D
+2026-07-04 13:28:59.102968) BLOCKED /login.php username=%27+OR+1%3D1+--+-&password=x
+2026-07-04 13:55:09.736035) BLOCKED /login.php username=%27+OR+1%3D1+--+-&password=x
+2026-07-04 13:56:18.551684) BLOCKED /login.php username=%27+OR+1%3D1+--+-&password=x
